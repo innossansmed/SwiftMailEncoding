@@ -1,0 +1,4 @@
+[submodule "Sources/Cuchardet"]
+	path = Sources/Cuchardet
+	url = git@github-innossans:innossansmed/uchardet.git
+	branch = master
